@@ -1,0 +1,297 @@
+iso3,iso2,nome,regiao
+ABW,aw,Aruba,Latin America & Caribbean 
+AFE,zh,Africa Eastern and Southern,Aggregates
+AFG,af,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan"
+AFR,a9,Africa,Aggregates
+AFW,zi,Africa Western and Central,Aggregates
+AGO,ao,Angola,Sub-Saharan Africa 
+ALB,al,Albania,Europe & Central Asia
+AND,ad,Andorra,Europe & Central Asia
+ARB,1a,Arab World,Aggregates
+ARE,ae,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan"
+ARG,ar,Argentina,Latin America & Caribbean 
+ARM,am,Armenia,Europe & Central Asia
+ASM,as,American Samoa,East Asia & Pacific
+ATG,ag,Antigua and Barbuda,Latin America & Caribbean 
+AUS,au,Australia,East Asia & Pacific
+AUT,at,Austria,Europe & Central Asia
+AZE,az,Azerbaijan,Europe & Central Asia
+BDI,bi,Burundi,Sub-Saharan Africa 
+BEA,b4,East Asia & Pacific (IBRD-only countries),Aggregates
+BEC,b7,Europe & Central Asia (IBRD-only countries),Aggregates
+BEL,be,Belgium,Europe & Central Asia
+BEN,bj,Benin,Sub-Saharan Africa 
+BFA,bf,Burkina Faso,Sub-Saharan Africa 
+BGD,bd,Bangladesh,South Asia
+BGR,bg,Bulgaria,Europe & Central Asia
+BHI,b1,IBRD countries classified as high income,Aggregates
+BHR,bh,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan"
+BHS,bs,"Bahamas, The",Latin America & Caribbean 
+BIH,ba,Bosnia and Herzegovina,Europe & Central Asia
+BLA,b2,Latin America & the Caribbean (IBRD-only countries),Aggregates
+BLR,by,Belarus,Europe & Central Asia
+BLZ,bz,Belize,Latin America & Caribbean 
+BMN,b3,"Middle East, North Africa, Afghanistan & Pakistan (IBRD only)",Aggregates
+BMU,bm,Bermuda,North America
+BOL,bo,Bolivia,Latin America & Caribbean 
+BRA,br,Brazil,Latin America & Caribbean 
+BRB,bb,Barbados,Latin America & Caribbean 
+BRN,bn,Brunei Darussalam,East Asia & Pacific
+BSS,b6,Sub-Saharan Africa (IBRD-only countries),Aggregates
+BTN,bt,Bhutan,South Asia
+BWA,bw,Botswana,Sub-Saharan Africa 
+CAA,c9,Sub-Saharan Africa (IFC classification),Aggregates
+CAF,cf,Central African Republic,Sub-Saharan Africa 
+CAN,ca,Canada,North America
+CEA,c4,East Asia and the Pacific (IFC classification),Aggregates
+CEB,b8,Central Europe and the Baltics,Aggregates
+CEU,c5,Europe and Central Asia (IFC classification),Aggregates
+CHE,ch,Switzerland,Europe & Central Asia
+CHI,jg,Channel Islands,Europe & Central Asia
+CHL,cl,Chile,Latin America & Caribbean 
+CHN,cn,China,East Asia & Pacific
+CIV,ci,Cote d'Ivoire,Sub-Saharan Africa 
+CLA,c6,Latin America and the Caribbean (IFC classification),Aggregates
+CME,c7,Middle East and North Africa (IFC classification),Aggregates
+CMR,cm,Cameroon,Sub-Saharan Africa 
+COD,cd,"Congo, Dem. Rep.",Sub-Saharan Africa 
+COG,cg,"Congo, Rep.",Sub-Saharan Africa 
+COL,co,Colombia,Latin America & Caribbean 
+COM,km,Comoros,Sub-Saharan Africa 
+CPV,cv,Cabo Verde,Sub-Saharan Africa 
+CRI,cr,Costa Rica,Latin America & Caribbean 
+CSA,c8,South Asia (IFC classification),Aggregates
+CSS,s3,Caribbean small states,Aggregates
+CUB,cu,Cuba,Latin America & Caribbean 
+CUW,cw,Curacao,Latin America & Caribbean 
+CYM,ky,Cayman Islands,Latin America & Caribbean 
+CYP,cy,Cyprus,Europe & Central Asia
+CZE,cz,Czechia,Europe & Central Asia
+DEA,d4,East Asia & Pacific (IDA-eligible countries),Aggregates
+DEC,d7,Europe & Central Asia (IDA-eligible countries),Aggregates
+DEU,de,Germany,Europe & Central Asia
+DJI,dj,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan"
+DLA,d2,Latin America & the Caribbean (IDA-eligible countries),Aggregates
+DMA,dm,Dominica,Latin America & Caribbean 
+DMN,d3,"Middle East, North Africa, Afghanistan & Pakistan (IDA total)",Aggregates
+DNK,dk,Denmark,Europe & Central Asia
+DNS,n6,IDA countries in Sub-Saharan Africa not classified as fragile situations ,Aggregates
+DOM,do,Dominican Republic,Latin America & Caribbean 
+DSA,d5,South Asia (IDA-eligible countries),Aggregates
+DSF,f6,IDA countries in Sub-Saharan Africa classified as fragile situations ,Aggregates
+DSS,d6,Sub-Saharan Africa (IDA-eligible countries),Aggregates
+DZA,dz,Algeria,"Middle East, North Africa, Afghanistan & Pakistan"
+EAP,4e,East Asia & Pacific (excluding high income),Aggregates
+EAR,v2,Early-demographic dividend,Aggregates
+EAS,z4,East Asia & Pacific,Aggregates
+ECA,7e,Europe & Central Asia (excluding high income),Aggregates
+ECS,z7,Europe & Central Asia,Aggregates
+ECU,ec,Ecuador,Latin America & Caribbean 
+EGY,eg,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan"
+EMU,xc,Euro area,Aggregates
+ERI,er,Eritrea,Sub-Saharan Africa 
+ESP,es,Spain,Europe & Central Asia
+EST,ee,Estonia,Europe & Central Asia
+ETH,et,Ethiopia,Sub-Saharan Africa 
+EUU,eu,European Union,Aggregates
+FCV,f2,"Fragility, Conflict, and Violence (FCV) situations",Aggregates
+FIN,fi,Finland,Europe & Central Asia
+FJI,fj,Fiji,East Asia & Pacific
+FRA,fr,France,Europe & Central Asia
+FRO,fo,Faroe Islands,Europe & Central Asia
+FSM,fm,"Micronesia, Fed. Sts.",East Asia & Pacific
+FXS,6f,"IDA countries classified as fragile situations, excluding Sub-Saharan Africa",Aggregates
+GAB,ga,Gabon,Sub-Saharan Africa 
+GBR,gb,United Kingdom,Europe & Central Asia
+GEO,ge,Georgia,Europe & Central Asia
+GHA,gh,Ghana,Sub-Saharan Africa 
+GIB,gi,Gibraltar,Europe & Central Asia
+GIN,gn,Guinea,Sub-Saharan Africa 
+GMB,gm,"Gambia, The",Sub-Saharan Africa 
+GNB,gw,Guinea-Bissau,Sub-Saharan Africa 
+GNQ,gq,Equatorial Guinea,Sub-Saharan Africa 
+GRC,gr,Greece,Europe & Central Asia
+GRD,gd,Grenada,Latin America & Caribbean 
+GRL,gl,Greenland,Europe & Central Asia
+GTM,gt,Guatemala,Latin America & Caribbean 
+GUM,gu,Guam,East Asia & Pacific
+GUY,gy,Guyana,Latin America & Caribbean 
+HIC,xd,High income,Aggregates
+HKG,hk,"Hong Kong SAR, China",East Asia & Pacific
+HND,hn,Honduras,Latin America & Caribbean 
+HPC,xe,Heavily indebted poor countries (HIPC),Aggregates
+HRV,hr,Croatia,Europe & Central Asia
+HTI,ht,Haiti,Latin America & Caribbean 
+HUN,hu,Hungary,Europe & Central Asia
+IBB,zb,"IBRD, including blend",Aggregates
+IBD,xf,IBRD only,Aggregates
+IBT,zt,IDA & IBRD total,Aggregates
+IDA,xg,IDA total,Aggregates
+IDB,xh,IDA blend,Aggregates
+IDN,id,Indonesia,East Asia & Pacific
+IDX,xi,IDA only,Aggregates
+IMN,im,Isle of Man,Europe & Central Asia
+IND,in,India,South Asia
+INX,xy,Not classified,Aggregates
+IRL,ie,Ireland,Europe & Central Asia
+IRN,ir,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan"
+IRQ,iq,Iraq,"Middle East, North Africa, Afghanistan & Pakistan"
+ISL,is,Iceland,Europe & Central Asia
+ISR,il,Israel,"Middle East, North Africa, Afghanistan & Pakistan"
+ITA,it,Italy,Europe & Central Asia
+JAM,jm,Jamaica,Latin America & Caribbean 
+JOR,jo,Jordan,"Middle East, North Africa, Afghanistan & Pakistan"
+JPN,jp,Japan,East Asia & Pacific
+KAZ,kz,Kazakhstan,Europe & Central Asia
+KEN,ke,Kenya,Sub-Saharan Africa 
+KGZ,kg,Kyrgyz Republic,Europe & Central Asia
+KHM,kh,Cambodia,East Asia & Pacific
+KIR,ki,Kiribati,East Asia & Pacific
+KNA,kn,St. Kitts and Nevis,Latin America & Caribbean 
+KOR,kr,"Korea, Rep.",East Asia & Pacific
+KWT,kw,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan"
+LAC,xj,Latin America & Caribbean (excluding high income),Aggregates
+LAO,la,Lao PDR,East Asia & Pacific
+LBN,lb,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan"
+LBR,lr,Liberia,Sub-Saharan Africa 
+LBY,ly,Libya,"Middle East, North Africa, Afghanistan & Pakistan"
+LCA,lc,St. Lucia,Latin America & Caribbean 
+LCN,zj,Latin America & Caribbean ,Aggregates
+LDC,xl,Least developed countries: UN classification,Aggregates
+LIC,xm,Low income,Aggregates
+LIE,li,Liechtenstein,Europe & Central Asia
+LKA,lk,Sri Lanka,South Asia
+LMC,xn,Lower middle income,Aggregates
+LMY,xo,Low & middle income,Aggregates
+LSO,ls,Lesotho,Sub-Saharan Africa 
+LTE,v3,Late-demographic dividend,Aggregates
+LTU,lt,Lithuania,Europe & Central Asia
+LUX,lu,Luxembourg,Europe & Central Asia
+LVA,lv,Latvia,Europe & Central Asia
+MAC,mo,"Macao SAR, China",East Asia & Pacific
+MAF,mf,St. Martin (French part),Latin America & Caribbean 
+MAR,ma,Morocco,"Middle East, North Africa, Afghanistan & Pakistan"
+MCO,mc,Monaco,Europe & Central Asia
+MDA,md,Moldova,Europe & Central Asia
+MDE,m1,Middle East (developing only),Aggregates
+MDG,mg,Madagascar,Sub-Saharan Africa 
+MDV,mv,Maldives,South Asia
+MEA,zq,"Middle East, North Africa, Afghanistan & Pakistan",Aggregates
+MEX,mx,Mexico,Latin America & Caribbean 
+MHL,mh,Marshall Islands,East Asia & Pacific
+MIC,xp,Middle income,Aggregates
+MKD,mk,North Macedonia,Europe & Central Asia
+MLI,ml,Mali,Sub-Saharan Africa 
+MLT,mt,Malta,"Middle East, North Africa, Afghanistan & Pakistan"
+MMR,mm,Myanmar,East Asia & Pacific
+MNA,xq,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",Aggregates
+MNE,me,Montenegro,Europe & Central Asia
+MNG,mn,Mongolia,East Asia & Pacific
+MNP,mp,Northern Mariana Islands,East Asia & Pacific
+MOZ,mz,Mozambique,Sub-Saharan Africa 
+MRT,mr,Mauritania,Sub-Saharan Africa 
+MUS,mu,Mauritius,Sub-Saharan Africa 
+MWI,mw,Malawi,Sub-Saharan Africa 
+MYS,my,Malaysia,East Asia & Pacific
+NAC,xu,North America,Aggregates
+NAF,m2,North Africa,Aggregates
+NAM,na,Namibia,Sub-Saharan Africa 
+NCL,nc,New Caledonia,East Asia & Pacific
+NER,ne,Niger,Sub-Saharan Africa 
+NGA,ng,Nigeria,Sub-Saharan Africa 
+NIC,ni,Nicaragua,Latin America & Caribbean 
+NLD,nl,Netherlands,Europe & Central Asia
+NOR,no,Norway,Europe & Central Asia
+NPL,np,Nepal,South Asia
+NRS,6x,Non-resource rich Sub-Saharan Africa countries,Aggregates
+NRU,nr,Naoero,East Asia & Pacific
+NXS,6n,"IDA countries not classified as fragile situations, excluding Sub-Saharan Africa",Aggregates
+NZL,nz,New Zealand,East Asia & Pacific
+OED,oe,OECD members,Aggregates
+OMN,om,Oman,"Middle East, North Africa, Afghanistan & Pakistan"
+OSS,s4,Other small states,Aggregates
+PAK,pk,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan"
+PAN,pa,Panama,Latin America & Caribbean 
+PER,pe,Peru,Latin America & Caribbean 
+PHL,ph,Philippines,East Asia & Pacific
+PLW,pw,Palau,East Asia & Pacific
+PNG,pg,Papua New Guinea,East Asia & Pacific
+POL,pl,Poland,Europe & Central Asia
+PRE,v1,Pre-demographic dividend,Aggregates
+PRI,pr,Puerto Rico (US),Latin America & Caribbean 
+PRK,kp,"Korea, Dem. People's Rep.",East Asia & Pacific
+PRT,pt,Portugal,Europe & Central Asia
+PRY,py,Paraguay,Latin America & Caribbean 
+PSE,ps,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan"
+PSS,s2,Pacific island small states,Aggregates
+PST,v4,Post-demographic dividend,Aggregates
+PYF,pf,French Polynesia,East Asia & Pacific
+QAT,qa,Qatar,"Middle East, North Africa, Afghanistan & Pakistan"
+ROU,ro,Romania,Europe & Central Asia
+RRS,r6,Resource rich Sub-Saharan Africa countries,Aggregates
+RUS,ru,Russian Federation,Europe & Central Asia
+RWA,rw,Rwanda,Sub-Saharan Africa 
+SAS,8s,South Asia,Aggregates
+SAU,sa,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan"
+SDN,sd,Sudan,Sub-Saharan Africa 
+SEN,sn,Senegal,Sub-Saharan Africa 
+SGP,sg,Singapore,East Asia & Pacific
+SLB,sb,Solomon Islands,East Asia & Pacific
+SLE,sl,Sierra Leone,Sub-Saharan Africa 
+SLV,sv,El Salvador,Latin America & Caribbean 
+SMR,sm,San Marino,Europe & Central Asia
+SOM,so,"Somalia, Fed. Rep.",Sub-Saharan Africa 
+SRB,rs,Serbia,Europe & Central Asia
+SSA,zf,Sub-Saharan Africa (excluding high income),Aggregates
+SSD,ss,South Sudan,Sub-Saharan Africa 
+SSF,zg,Sub-Saharan Africa ,Aggregates
+SST,s1,Small states,Aggregates
+STP,st,Sao Tome and Principe,Sub-Saharan Africa 
+SUR,sr,Suriname,Latin America & Caribbean 
+SVK,sk,Slovak Republic,Europe & Central Asia
+SVN,si,Slovenia,Europe & Central Asia
+SWE,se,Sweden,Europe & Central Asia
+SWZ,sz,Eswatini,Sub-Saharan Africa 
+SXM,sx,Sint Maarten (Dutch part),Latin America & Caribbean 
+SXZ,a4,Sub-Saharan Africa excluding South Africa,Aggregates
+SYC,sc,Seychelles,Sub-Saharan Africa 
+SYR,sy,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan"
+TCA,tc,Turks and Caicos Islands,Latin America & Caribbean 
+TCD,td,Chad,Sub-Saharan Africa 
+TEA,t4,East Asia & Pacific (IDA & IBRD countries),Aggregates
+TEC,t7,Europe & Central Asia (IDA & IBRD countries),Aggregates
+TGO,tg,Togo,Sub-Saharan Africa 
+THA,th,Thailand,East Asia & Pacific
+TJK,tj,Tajikistan,Europe & Central Asia
+TKM,tm,Turkmenistan,Europe & Central Asia
+TLA,t2,Latin America & the Caribbean (IDA & IBRD countries),Aggregates
+TLS,tl,Timor-Leste,East Asia & Pacific
+TMN,t3,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",Aggregates
+TON,to,Tonga,East Asia & Pacific
+TSA,t5,South Asia (IDA & IBRD),Aggregates
+TSS,t6,Sub-Saharan Africa (IDA & IBRD countries),Aggregates
+TTO,tt,Trinidad and Tobago,Latin America & Caribbean 
+TUN,tn,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan"
+TUR,tr,Turkiye,Europe & Central Asia
+TUV,tv,Tuvalu,East Asia & Pacific
+TZA,tz,Tanzania,Sub-Saharan Africa 
+UGA,ug,Uganda,Sub-Saharan Africa 
+UKR,ua,Ukraine,Europe & Central Asia
+UMC,xt,Upper middle income,Aggregates
+URY,uy,Uruguay,Latin America & Caribbean 
+USA,us,United States,North America
+UZB,uz,Uzbekistan,Europe & Central Asia
+VCT,vc,St. Vincent and the Grenadines,Latin America & Caribbean 
+VEN,ve,"Venezuela, RB",Latin America & Caribbean 
+VGB,vg,British Virgin Islands,Latin America & Caribbean 
+VIR,vi,Virgin Islands (U.S.),Latin America & Caribbean 
+VNM,vn,Viet Nam,East Asia & Pacific
+VUT,vu,Vanuatu,East Asia & Pacific
+WLD,1w,World,Aggregates
+WSM,ws,Samoa,East Asia & Pacific
+XKX,xk,Kosovo,Europe & Central Asia
+XZN,a5,Sub-Saharan Africa excluding South Africa and Nigeria,Aggregates
+YEM,ye,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan"
+ZAF,za,South Africa,Sub-Saharan Africa 
+ZMB,zm,Zambia,Sub-Saharan Africa 
+ZWE,zw,Zimbabwe,Sub-Saharan Africa 
