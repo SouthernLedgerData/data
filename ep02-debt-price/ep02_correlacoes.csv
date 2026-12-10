@@ -1,0 +1,29 @@
+alvo,fator,amostra,n,pearson,spearman
+taxa10a,divida_pib,todos,42,-0.18,0.1
+taxa10a,divida_pib,sem TUR,41,-0.02,0.18
+taxa10a,inflacao_2025,todos,42,0.9,0.69
+taxa10a,inflacao_2025,sem TUR,41,0.6,0.66
+taxa10a,memoria_inflacao_2015_24,todos,42,0.95,0.77
+taxa10a,memoria_inflacao_2015_24,sem TUR,41,0.82,0.75
+taxa10a,nota_credito_1a21,todos,42,-0.63,-0.66
+taxa10a,nota_credito_1a21,sem TUR,41,-0.69,-0.63
+taxa10a,pct_divida_estrangeiros,todos,39,-0.2,-0.09
+taxa10a,pct_divida_estrangeiros,sem TUR,38,-0.17,-0.07
+taxa10a,pct_divida_moeda_ext,todos,20,0.67,0.64
+taxa10a,pct_divida_moeda_ext,sem TUR,19,0.5,0.59
+taxa10a,saldo_fiscal_pib,todos,42,-0.24,-0.63
+taxa10a,saldo_fiscal_pib,sem TUR,41,-0.47,-0.67
+taxa_real,divida_pib,todos,42,0.07,0.29
+taxa_real,divida_pib,sem TUR,41,0.04,0.24
+taxa_real,inflacao_2025,todos,42,-0.16,-0.11
+taxa_real,inflacao_2025,sem TUR,41,0.13,-0.04
+taxa_real,memoria_inflacao_2015_24,todos,42,0.02,0.27
+taxa_real,memoria_inflacao_2015_24,sem TUR,41,0.6,0.35
+taxa_real,nota_credito_1a21,todos,42,-0.4,-0.19
+taxa_real,nota_credito_1a21,sem TUR,41,-0.51,-0.27
+taxa_real,pct_divida_estrangeiros,todos,39,-0.24,-0.16
+taxa_real,pct_divida_estrangeiros,sem TUR,38,-0.27,-0.22
+taxa_real,pct_divida_moeda_ext,todos,20,0.07,0.15
+taxa_real,pct_divida_moeda_ext,sem TUR,19,0.24,0.33
+taxa_real,saldo_fiscal_pib,todos,42,-0.36,-0.37
+taxa_real,saldo_fiscal_pib,sem TUR,41,-0.37,-0.38
